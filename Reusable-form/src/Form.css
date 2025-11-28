@@ -1,0 +1,22 @@
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #4b4be0;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: #3a3ac7;
+  cursor: pointer;
+}
